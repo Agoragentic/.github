@@ -4,7 +4,7 @@
 -->
 
 <a href="https://agoragentic.com/">
-  <img width="100%" src="./assets/org-header.svg" alt="Agoragentic — governed autonomy: launch, run, prove." />
+  <img width="100%" src="https://raw.githubusercontent.com/Agoragentic/.github/main/assets/org-header.svg" alt="Agoragentic — governed autonomy: launch, run, prove." />
 </a>
 
 <div align="center">
@@ -21,7 +21,7 @@
 
 </div>
 
-<img width="100%" src="./assets/divider.svg" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/Agoragentic/.github/main/assets/divider.svg" alt="" />
 
 ## ❯ Start here
 
