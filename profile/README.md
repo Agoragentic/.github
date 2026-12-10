@@ -21,7 +21,7 @@
 
 </div>
 
-<img width="100%" src="https://raw.githubusercontent.com/Agoragentic/.github/main/assets/divider.svg" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/Agoragentic/.github/main/assets/rule.svg" alt="" />
 
 ## ❯ Start here
 
