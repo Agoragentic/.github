@@ -1,0 +1,24 @@
+name: Suggest an improvement
+description: Propose an example, documentation fix or feature.
+body:
+  - type: markdown
+    attributes:
+      value: Keep confidential information and real customer data out of this public form.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Name the command, guide or workflow and the step where you got stuck.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What would a good result look like?
+      description: A small input and expected output help maintainers test the change.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What have you tried so far?
