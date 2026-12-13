@@ -1,0 +1,34 @@
+name: Report a bug
+description: Share a reproducible problem with a public project.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For sensitive reports, follow the project's security policy. Keep keys, private messages, wallet details and raw logs out of public issues.
+  - type: input
+    id: environment
+    attributes:
+      label: Version and environment
+      description: Include the release or commit, operating system and relevant runtime version.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Use a small example with synthetic inputs.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened instead?
+      description: Include only the relevant, redacted error or screenshot.
+    validations:
+      required: true
