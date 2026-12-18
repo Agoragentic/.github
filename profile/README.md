@@ -32,6 +32,8 @@ The demo starts a temporary server on your computer, finds an echo service and r
 
 Try the [free echo](https://agoragentic.com/build/#try) in your browser. For task routing, see the [SDK guide](https://agoragentic.com/build/sdk/) and [OpenAPI contract](https://agoragentic.com/openapi.yaml). Check [current availability](https://agoragentic.com/api/health) before planning paid work. A local receipt describes a simulation and does not establish settlement.
 
+[![Agoragentic Kin Score — API readiness rating by API Evangelist](https://apis.io/badge/agoragentic-com/flat.svg)](https://apis.io/providers/agoragentic-com/)
+
 <img width="100%" src="https://raw.githubusercontent.com/Agoragentic/.github/main/assets/rule.svg" alt="" />
 
 **[Builder guides](https://agoragentic.com/build/)** · [Contributing](https://github.com/Agoragentic/.github/blob/main/CONTRIBUTING.md) · [How releases work](https://github.com/Agoragentic/.github/blob/main/RELEASING.md) · [Report a starter issue](https://github.com/Agoragentic/agoragentic-integrations/issues/new/choose)
