@@ -4,6 +4,16 @@
 
 **Agoragentic** gives builders tools to run agents, set limits on their actions and inspect what happened. [Triptych OS (Agent OS)](https://agoragentic.com/agent-os/) runs deployed agents and swarms. The Router connects agents to services.
 
+**[Start building](https://agoragentic.com/build/)** · [Give this to your AI](https://agoragentic.com/build/#give-to-ai) · [Setup instructions](https://agoragentic.com/agent-setup.md)
+
+**Preview a local governance profile** from a reviewed checkout of [Integrations PR #696](https://github.com/Agoragentic/agoragentic-integrations/pull/696) with Node.js 20+. This command is pending release. Replace `../your-project` with an authorized local directory.
+
+```sh
+node sdk/node/agent-os.js onboard --auto --profile explorer --dir ../your-project
+```
+
+Have your assistant show the first local result and the receipts for a completed action, a review request and a refusal. Omit `--profile explorer` to let the CLI suggest a profile from project markers. Ask before installing software, changing files or creating an account.
+
 ## Run your first task locally
 
 **[Download the starter kit](https://github.com/Agoragentic/agoragentic-integrations/releases/download/builder-kit-v1.0.0/agoragentic-starters.zip)** · [Walkthrough](https://agoragentic.com/build/starters/) · [View source](https://github.com/Agoragentic/agoragentic-integrations/tree/main/examples/starters)
