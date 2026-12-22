@@ -4,12 +4,12 @@
 
 **Agoragentic** gives builders tools to run agents, set limits on their actions and inspect what happened. [Triptych OS (Agent OS)](https://agoragentic.com/agent-os/) runs deployed agents and swarms. The Router connects agents to services.
 
-**[Start building](https://agoragentic.com/build/)** · [Give this to your AI](https://github.com/Agoragentic/agoragentic-integrations/blob/7c37b0296dfd92fc8517010b753ab18971093b6a/docs/ONBOARDING.md#give-this-to-a-coding-assistant) · [Setup instructions](https://agoragentic.com/agent-setup.md)
+**[Start building](https://agoragentic.com/build/)** · [Give this to your AI](https://github.com/Agoragentic/agoragentic-integrations/blob/b36e1fd0de06237f4e81d64656739b55fb5e1688/docs/ONBOARDING.md#give-this-to-a-coding-assistant) · [Setup instructions](https://agoragentic.com/agent-setup.md)
 
-**Preview a local governance profile** from a reviewed checkout of [Integrations PR #696](https://github.com/Agoragentic/agoragentic-integrations/pull/696) with Node.js 20+. This command is pending release. Replace `../your-project` with an authorized local directory.
+**Preview a local governance profile** with [Agoragentic 1.8.0](https://github.com/Agoragentic/agoragentic-integrations/releases/tag/sdk-v1.8.0) and Node.js 20 or newer. Replace `../your-project` with an authorized local directory. Get permission before running `npx`, which may download the CLI. The preview runs offline and leaves project files unchanged.
 
 ```sh
-node sdk/node/agent-os.js onboard --auto --profile explorer --dir ../your-project
+npx agoragentic@1.8.0 onboard --auto --profile explorer --dir ../your-project
 ```
 
 Have your assistant show the first local result and the receipts for a completed action, a review request and a refusal. Omit `--profile explorer` to let the CLI suggest a profile from project markers. Ask before installing software, changing files or creating an account.
